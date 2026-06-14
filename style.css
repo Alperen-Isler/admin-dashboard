@@ -12,6 +12,10 @@
   }
 }
 
+:root{
+  --sidebar-background-color: rgb(23, 166, 233);
+}
+
 body {
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
@@ -48,9 +52,9 @@ h1{
     align-items: center;
     font-size: 2.5rem;
     gap: 5px;;
-    padding-left: 10%;
     padding-top: 5%;
     padding-bottom: 15%;
+    flex-wrap: nowrap;
 }
 
 a{
@@ -60,16 +64,47 @@ a{
 
 a:hover .sidebar-icon{
   cursor: pointer;
-  fill: grey;
+  fill: var(--sidebar-background-color);
 }
 
 a:hover{
   cursor: pointer;
-  color: grey;
+  color: var(--sidebar-background-color);
+}
+
+.sidebar-link:hover{
+  background-color: white;
+  padding-left: 20px;
+  opacity: 90%;
+}
+
+input[type="text"]:focus{
+  outline: none;
+  border: solid 2px var(--sidebar-background-color);
+  background-color: white;
+}
+
+input[type="text"]{
+  border-radius: 10px;
+  border: none;
+  opacity: 80%;
+  width: 50%;
+  margin-right: auto;
+  padding-left: 10px;
+  background-color: var(--sidebar-background-color);
+}
+
+::placeholder{
+  color: white;
+}
+
+input:focus::placeholder{
+  color: var(--sidebar-background-color);
 }
 
 .sidebar > ul{
     padding-bottom: 20%;
+    padding-left: 0;
 }
 
 .sidebar > ul > a > li{
@@ -96,20 +131,100 @@ a:hover{
 .sidebar{
     display: flex;
     flex-direction: column;
-    background-color: rgb(23, 166, 233);
+    background-color: var(--sidebar-background-color);
     color: white;
     grid-column: 1 / 2;
     grid-row: 1 / -1;
+    padding-left: 10%;
 }
 
 .header{
     grid-column: 2 / 5;
     grid-row: 1 / 2;
+    box-shadow: 0px 10px 10px -10px black;
 }
 
 .main{
+    z-index: -1;
     grid-column: 2 / 5;
     grid-row: 2 / 3;
+    background-color: #e1e1e1;
+}
+
+.header-section-one{
+  display: flex;
+  align-items: center;
+  padding-left: 5%;
+  padding-right: 5%;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  gap: 8px;
+}
+
+.header-section-two{
+  display: flex;
+  padding-left: 5%;
+  padding-right: 5%;
+  gap: 8px;
+}
+
+.profile-icon-big{
+  width: 50px;
+  height: auto;
+}
+
+.search-icon{
+  width: 30px;
+  height: auto;
+}
+
+.bell-icon{
+  height: 25px;
+  width: auto;
+  margin-right: 50px;
+  margin-left: auto;
+}
+
+.bell-icon:hover{
+  cursor: pointer;
+  fill: var(--sidebar-background-color);
+}
+
+.bold{
+  font-weight: bold;
+}
+
+.small-text{
+  padding: 5px;
+  font-size: 1rem;
+}
+
+.big-text{
+  padding: 3px;
+  font-size: 1.5rem;
+  margin-right: auto;
+}
+
+.button-action.first{
+  margin-left: auto;
+}
+
+.button-action{
+  width: 130px;
+  border: none;
+  font-size: 1.2rem;
+  font-weight: bold;
+  background-color: var(--sidebar-background-color);
+  color: white;
+  border-radius: 50px;
+  margin-left: 80px;
+}
+
+.button-action:hover{
+  background-color: whitesmoke;
+  cursor: pointer;
+  border: solid 3px var(--sidebar-background-color);
+  color: var(--sidebar-background-color);
 }
 
 #dashboard-logo{
