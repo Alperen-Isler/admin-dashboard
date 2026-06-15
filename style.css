@@ -57,6 +57,14 @@ h1{
     flex-wrap: nowrap;
 }
 
+#calculator-img{
+  width: 150px;
+  height: auto;
+  border: solid 2px black;
+  border-radius: 10px;
+  padding: 5px;
+}
+
 a{
   text-decoration: none;
   color: white;
@@ -221,14 +229,14 @@ input:focus::placeholder{
 }
 
 .button-action{
-  width: 130px;
+  width: 180px;
   border: none;
   font-size: 1.2rem;
   font-weight: bold;
   background-color: var(--sidebar-background-color);
   color: white;
   border-radius: 50px;
-  margin-left: 80px;
+  margin-left: 50px;
 }
 
 .button-action:hover{
@@ -247,24 +255,50 @@ input:focus::placeholder{
 }
 
 .your-projects-title{
+  align-self: center;
+  justify-self: center;
   margin-top: 2%;
   padding-top: 5px;
-  padding-bottom: 5px;
   padding-left: 20px;
   padding-right: 20px;
   background-color: var(--sidebar-background-color);
   grid-row: 1 / 2;
   grid-column: 1 / 3;
   justify-self: center;
-  border-radius: 30px;
+  border-radius: 20px;
   color: white;
+  box-shadow: 8px 5px 5px grey;
 }
 
 .project-card{
+  display: grid;
+  grid-template-rows: 1fr 2fr;
+  grid-template-columns: 3fr 1fr;
   margin: 3%;
   box-shadow: 8px 5px 10px grey;
   border-radius: 30px;
   background-color: white;
+  border-left: 10px solid var(--sidebar-background-color);
+}
+
+.project-card-description{
+  grid-column: 1 / 3;
+  grid-row: 1 / 2;
+  margin-top: 5%;
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+.project-screenshot{
+  margin-left: 15%;
+  align-self: center;
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+}
+
+.project-links{
+  grid-column: 2 / 3;
+  grid-row: 2 / 4;
 }
 
 #dashboard-logo{
